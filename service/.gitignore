@@ -1,0 +1,55 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Local audio files
+*.mp3
+*.wav
+*.mp4
+*.ogg
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# JetBrains
+.idea/
+
+# Azure Functions
+local.settings.json
+
+# App settings with secrets (keep templates)
+appsettings.Development.json
+appsettings.Production.json
+appsettings.*.json
+!appsettings.json
+
+# Temporary files
+*.tmp
+*.temp
