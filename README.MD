@@ -10,7 +10,6 @@ A .NET 8 web service that demonstrates automated phone calling capabilities usin
 - [Features](#features)
 - [Deployment Guide](#deployment-guide)
 - [Configuration](#configuration)
-- [Testing](#testing)
 - [API Reference](#api-reference)
 - [Troubleshooting](#troubleshooting)
 
@@ -58,20 +57,20 @@ The service is built with .NET 8 and uses Azure Communication Services for call 
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
-│   Client App    │    │  Call Automation │    │  Phone System   │
-│                 │    │     Service      │    │                 │
+│   Client App    │    │ Call Automation │    │  Phone System   │
+│                 │    │    Service      │    │                 │
 └─────────┬───────┘    └─────────┬───────┘    └─────────┬───────┘
           │                      │                      │
           │ 1. /makecall         │                      │
           │    (phone, message)  │                      │
           ├─────────────────────►│                      │
           │                      │                      │
-          │                      │ 2. Text-to-Speech   │
+          │                      │ 2. Text-to-Speech    │
           │                      ├─────────────────────►│
           │                      │    (Azure Cognitive  │
           │                      │     Services)        │
           │                      │                      │
-          │                      │ 3. Upload Audio     │
+          │                      │ 3. Upload Audio      │
           │                      ├─────────────────────►│
           │                      │    (Azure Storage)   │
           │                      │                      │
